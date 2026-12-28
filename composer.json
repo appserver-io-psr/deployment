@@ -4,10 +4,10 @@
     "homepage": "https://github.com/appserver-io-psr/deployment",
     "license": "OSL-3.0",
     "require": {
-        "php": ">=5.5.0"
+        "php": ">=8.2"
     },
     "require-dev": {
-        "appserver-io/build": "~1.0"
+        "phpunit/phpunit": "^10.5"
     },
     "autoload": {
         "psr-0": {

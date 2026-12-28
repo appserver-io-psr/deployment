@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Deployment;
  * @link      https://github.com/appserver-io-psr/deployment
  * @link      http://www.appserver.io
  */
-class DescriptorWrapperTest extends \PHPUnit_Framework_TestCase
+class DescriptorWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -44,9 +44,9 @@ class DescriptorWrapperTest extends \PHPUnit_Framework_TestCase
      * This method is called before a test is executed.
      *
      * @return void
-     * @see \PHPUnit_Framework_TestCase::setUp()
+     * @see \PHPUnit\Framework\TestCase::setUp()
      */
-    protected function setUp()
+    protected function setUp(): void
     {
         $this->descriptorWrapper = new DescriptorWrapper();
     }
@@ -60,7 +60,7 @@ class DescriptorWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the descriptor interface
-        $stub = $this->getMock('\AppserverIo\Psr\Deployment\DescriptorInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Deployment\DescriptorInterface')->getMock();
 
         // configure the stub
         $stub->expects($this->once())

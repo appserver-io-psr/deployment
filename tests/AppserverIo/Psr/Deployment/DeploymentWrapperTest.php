@@ -29,7 +29,7 @@ namespace AppserverIo\Psr\Deployment;
  * @link      https://github.com/appserver-io-psr/deployment
  * @link      http://www.appserver.io
  */
-class DeploymentWrapperTest extends \PHPUnit_Framework_TestCase
+class DeploymentWrapperTest extends \PHPUnit\Framework\TestCase
 {
 
     /**
@@ -41,7 +41,7 @@ class DeploymentWrapperTest extends \PHPUnit_Framework_TestCase
     {
 
         // create a stub for the ServletRequest interface
-        $stub = $this->getMock('\AppserverIo\Psr\Deployment\DeploymentInterface');
+        $stub = $this->getMockBuilder('\AppserverIo\Psr\Deployment\DeploymentInterface')->getMock();
 
         // configure the stub.
         $stub->expects($this->once())
